@@ -1,0 +1,16 @@
+# Core web UI
+streamlit
+
+# TTS
+pyttsx3
+
+# STT
+vosk
+sounddevice
+numpy
+
+# Ollama client (HTTP)
+requests
+
+# Optional for platform consistency
+pyaudio ; platform_system == "Windows"
